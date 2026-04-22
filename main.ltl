@@ -1,0 +1,15 @@
+// lateralus-scoop-bucket/main.ltl
+//
+// Scoop bucket manifest for Windows installations.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("lateralus-scoop-bucket v0.1.0")
+    io::println("Scoop bucket manifest for Windows installations.")
+    0
+}
